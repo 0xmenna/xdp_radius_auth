@@ -1,0 +1,8 @@
+BasedOnStyle: LLVM
+IndentWidth: 8
+UseTab: Always
+AllowShortFunctionsOnASingleLine: Empty
+BreakBeforeBraces: Linux
+ColumnLimit: 80
+IncludeBlocks: Preserve
+SortIncludes: false

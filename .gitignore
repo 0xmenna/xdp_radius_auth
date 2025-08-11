@@ -1,0 +1,56 @@
+# =========================================
+# C and eBPF build artifacts
+# =========================================
+*.o
+*.a
+*.so
+*.ko
+*.cmd
+*.mod
+*.mod.c
+*.order
+*.symvers
+*.d
+*.dwo
+*.ll
+*.bc
+*.elf
+*.map
+
+# eBPF specific
+*.skel.h
+*.bpf.o
+*.bpf.c
+*.bpf.s
+.bpf
+bpftool
+
+# =========================================
+# Rust build artifacts
+# =========================================
+xdp_user/target/
+xdp_user/Cargo.lock
+*.rlib
+*.crate
+*.rs.bk
+
+# =========================================
+# Common build and editor artifacts
+# =========================================
+*.log
+*.tmp
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# IDE / editor files
+.vscode/
+.idea/
+*.iml
+
+# =========================================
+# Generated files
+# =========================================
+*.generated.*
